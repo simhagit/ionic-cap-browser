@@ -1,0 +1,535 @@
+{
+  "@@locale": "en",
+  "@@last_modified": "2026-02-23",
+
+  "appName": "VivahBandhan",
+  "@appName": { "description": "The name of the application" },
+
+  "tagline": "Where Families Find Perfect Matches",
+  "@tagline": { "description": "App tagline displayed on splash and login screens" },
+
+  "login": "Login",
+  "@login": { "description": "Login button or screen title" },
+
+  "register": "Register",
+  "@register": { "description": "Register button or screen title" },
+
+  "logout": "Logout",
+  "@logout": { "description": "Logout button text" },
+
+  "signInWithGoogle": "Sign in with Google",
+  "@signInWithGoogle": { "description": "Google sign-in button" },
+
+  "signInWithPhone": "Sign in with Phone",
+  "@signInWithPhone": { "description": "Phone sign-in button" },
+
+  "signInWithEmail": "Sign in with Email",
+  "@signInWithEmail": { "description": "Email sign-in button" },
+
+  "sendOtp": "Send OTP",
+  "@sendOtp": { "description": "Button to send one-time password" },
+
+  "verifyOtp": "Verify OTP",
+  "@verifyOtp": { "description": "Button to verify one-time password" },
+
+  "resendOtp": "Resend OTP",
+  "@resendOtp": { "description": "Button to resend one-time password" },
+
+  "enterPhoneNumber": "Enter Phone Number",
+  "@enterPhoneNumber": { "description": "Placeholder for phone number input" },
+
+  "enterOtp": "Enter OTP",
+  "@enterOtp": { "description": "Placeholder for OTP input" },
+
+  "enterEmail": "Enter Email",
+  "@enterEmail": { "description": "Placeholder for email input" },
+
+  "enterPassword": "Enter Password",
+  "@enterPassword": { "description": "Placeholder for password input" },
+
+  "home": "Home",
+  "@home": { "description": "Home tab label" },
+
+  "search": "Search",
+  "@search": { "description": "Search tab label" },
+
+  "matches": "Matches",
+  "@matches": { "description": "Matches tab label" },
+
+  "interests": "Interests",
+  "@interests": { "description": "Interests tab label" },
+
+  "chat": "Chat",
+  "@chat": { "description": "Chat tab label" },
+
+  "profile": "Profile",
+  "@profile": { "description": "Profile tab label" },
+
+  "settings": "Settings",
+  "@settings": { "description": "Settings screen title" },
+
+  "premium": "Premium",
+  "@premium": { "description": "Premium membership section" },
+
+  "notifications": "Notifications",
+  "@notifications": { "description": "Notifications screen title" },
+
+  "dailyRecommendations": "Daily Recommendations",
+  "@dailyRecommendations": { "description": "Section title for daily match recommendations" },
+
+  "newMatches": "New Matches",
+  "@newMatches": { "description": "Section title for new matches" },
+
+  "premiumMatches": "Premium Matches",
+  "@premiumMatches": { "description": "Section title for premium matches" },
+
+  "nearMe": "Near Me",
+  "@nearMe": { "description": "Section title for nearby profiles" },
+
+  "recentlyViewed": "Recently Viewed",
+  "@recentlyViewed": { "description": "Section title for recently viewed profiles" },
+
+  "whoViewedYou": "Who Viewed You",
+  "@whoViewedYou": { "description": "Section title showing who viewed the user profile" },
+
+  "shortlisted": "Shortlisted",
+  "@shortlisted": { "description": "Section title for shortlisted profiles" },
+
+  "sendInterest": "Send Interest",
+  "@sendInterest": { "description": "Button to send interest to a profile" },
+
+  "acceptInterest": "Accept Interest",
+  "@acceptInterest": { "description": "Button to accept a received interest" },
+
+  "declineInterest": "Decline Interest",
+  "@declineInterest": { "description": "Button to decline a received interest" },
+
+  "withdrawInterest": "Withdraw Interest",
+  "@withdrawInterest": { "description": "Button to withdraw a sent interest" },
+
+  "interestSent": "Interest Sent",
+  "@interestSent": { "description": "Status label when interest has been sent" },
+
+  "interestReceived": "Interest Received",
+  "@interestReceived": { "description": "Status label when interest has been received" },
+
+  "interestAccepted": "Interest Accepted",
+  "@interestAccepted": { "description": "Status label when interest has been accepted" },
+
+  "interestDeclined": "Interest Declined",
+  "@interestDeclined": { "description": "Status label when interest has been declined" },
+
+  "mutualMatch": "Mutual Match",
+  "@mutualMatch": { "description": "Label when both parties have matched" },
+
+  "basicInfo": "Basic Information",
+  "@basicInfo": { "description": "Profile section: basic information" },
+
+  "religiousCommunity": "Religious & Community Details",
+  "@religiousCommunity": { "description": "Profile section: religious and community details" },
+
+  "educationCareer": "Education & Career",
+  "@educationCareer": { "description": "Profile section: education and career details" },
+
+  "familyDetails": "Family Details",
+  "@familyDetails": { "description": "Profile section: family details" },
+
+  "locationDetails": "Location Details",
+  "@locationDetails": { "description": "Profile section: location details" },
+
+  "horoscopeDetails": "Horoscope Details",
+  "@horoscopeDetails": { "description": "Profile section: horoscope details" },
+
+  "lifestyleDetails": "Lifestyle Details",
+  "@lifestyleDetails": { "description": "Profile section: lifestyle details" },
+
+  "partnerPreferences": "Partner Preferences",
+  "@partnerPreferences": { "description": "Profile section: partner preferences" },
+
+  "photoUpload": "Photo Upload",
+  "@photoUpload": { "description": "Profile section: photo upload" },
+
+  "profileSummary": "Profile Summary",
+  "@profileSummary": { "description": "Profile section: summary overview" },
+
+  "fullName": "Full Name",
+  "@fullName": { "description": "Field label for full name" },
+
+  "dateOfBirth": "Date of Birth",
+  "@dateOfBirth": { "description": "Field label for date of birth" },
+
+  "age": "Age",
+  "@age": { "description": "Field label for age" },
+
+  "gender": "Gender",
+  "@gender": { "description": "Field label for gender" },
+
+  "male": "Male",
+  "@male": { "description": "Gender option: male" },
+
+  "female": "Female",
+  "@female": { "description": "Gender option: female" },
+
+  "height": "Height",
+  "@height": { "description": "Field label for height" },
+
+  "weight": "Weight",
+  "@weight": { "description": "Field label for weight" },
+
+  "maritalStatus": "Marital Status",
+  "@maritalStatus": { "description": "Field label for marital status" },
+
+  "neverMarried": "Never Married",
+  "@neverMarried": { "description": "Marital status option" },
+
+  "divorced": "Divorced",
+  "@divorced": { "description": "Marital status option" },
+
+  "widowed": "Widowed",
+  "@widowed": { "description": "Marital status option" },
+
+  "awaitingDivorce": "Awaiting Divorce",
+  "@awaitingDivorce": { "description": "Marital status option" },
+
+  "annulled": "Annulled",
+  "@annulled": { "description": "Marital status option" },
+
+  "religion": "Religion",
+  "@religion": { "description": "Field label for religion" },
+
+  "caste": "Caste",
+  "@caste": { "description": "Field label for caste" },
+
+  "subCaste": "Sub-Caste",
+  "@subCaste": { "description": "Field label for sub-caste" },
+
+  "gothram": "Gothram",
+  "@gothram": { "description": "Field label for gothram/gotra" },
+
+  "motherTongue": "Mother Tongue",
+  "@motherTongue": { "description": "Field label for mother tongue" },
+
+  "manglik": "Manglik",
+  "@manglik": { "description": "Field label for manglik status" },
+
+  "casteNoBar": "Caste No Bar",
+  "@casteNoBar": { "description": "Option indicating caste is not a barrier" },
+
+  "education": "Education",
+  "@education": { "description": "Field label for education" },
+
+  "occupation": "Occupation",
+  "@occupation": { "description": "Field label for occupation" },
+
+  "employer": "Employer",
+  "@employer": { "description": "Field label for employer" },
+
+  "annualIncome": "Annual Income",
+  "@annualIncome": { "description": "Field label for annual income" },
+
+  "workingCity": "Working City",
+  "@workingCity": { "description": "Field label for working city" },
+
+  "familyType": "Family Type",
+  "@familyType": { "description": "Field label for family type" },
+
+  "familyStatus": "Family Status",
+  "@familyStatus": { "description": "Field label for family status" },
+
+  "familyValues": "Family Values",
+  "@familyValues": { "description": "Field label for family values" },
+
+  "joint": "Joint",
+  "@joint": { "description": "Family type option: joint family" },
+
+  "nuclear": "Nuclear",
+  "@nuclear": { "description": "Family type option: nuclear family" },
+
+  "fatherOccupation": "Father's Occupation",
+  "@fatherOccupation": { "description": "Field label for father's occupation" },
+
+  "motherOccupation": "Mother's Occupation",
+  "@motherOccupation": { "description": "Field label for mother's occupation" },
+
+  "brothers": "Brothers",
+  "@brothers": { "description": "Field label for number of brothers" },
+
+  "sisters": "Sisters",
+  "@sisters": { "description": "Field label for number of sisters" },
+
+  "country": "Country",
+  "@country": { "description": "Field label for country" },
+
+  "state": "State",
+  "@state": { "description": "Field label for state" },
+
+  "city": "City",
+  "@city": { "description": "Field label for city" },
+
+  "nativePlace": "Native Place",
+  "@nativePlace": { "description": "Field label for native place" },
+
+  "citizenship": "Citizenship",
+  "@citizenship": { "description": "Field label for citizenship" },
+
+  "residencyStatus": "Residency Status",
+  "@residencyStatus": { "description": "Field label for residency status" },
+
+  "rashi": "Rashi",
+  "@rashi": { "description": "Field label for rashi (zodiac sign)" },
+
+  "nakshatra": "Nakshatra",
+  "@nakshatra": { "description": "Field label for nakshatra (birth star)" },
+
+  "birthTime": "Birth Time",
+  "@birthTime": { "description": "Field label for birth time" },
+
+  "birthPlace": "Birth Place",
+  "@birthPlace": { "description": "Field label for birth place" },
+
+  "horoscopeAvailable": "Horoscope Available",
+  "@horoscopeAvailable": { "description": "Field label indicating if horoscope is available" },
+
+  "diet": "Diet",
+  "@diet": { "description": "Field label for dietary preference" },
+
+  "vegetarian": "Vegetarian",
+  "@vegetarian": { "description": "Diet option: vegetarian" },
+
+  "nonVegetarian": "Non-Vegetarian",
+  "@nonVegetarian": { "description": "Diet option: non-vegetarian" },
+
+  "eggetarian": "Eggetarian",
+  "@eggetarian": { "description": "Diet option: eggetarian" },
+
+  "vegan": "Vegan",
+  "@vegan": { "description": "Diet option: vegan" },
+
+  "jain": "Jain",
+  "@jain": { "description": "Diet option: jain vegetarian" },
+
+  "smoking": "Smoking",
+  "@smoking": { "description": "Field label for smoking habit" },
+
+  "drinking": "Drinking",
+  "@drinking": { "description": "Field label for drinking habit" },
+
+  "never": "Never",
+  "@never": { "description": "Habit option: never" },
+
+  "occasionally": "Occasionally",
+  "@occasionally": { "description": "Habit option: occasionally" },
+
+  "regularly": "Regularly",
+  "@regularly": { "description": "Habit option: regularly" },
+
+  "aboutMe": "About Me",
+  "@aboutMe": { "description": "Section title for self-description" },
+
+  "partnerExpectations": "Partner Expectations",
+  "@partnerExpectations": { "description": "Section title for partner expectations" },
+
+  "createdBy": "Created By",
+  "@createdBy": { "description": "Field label for who created the profile" },
+
+  "searchByProfileId": "Search by Profile ID",
+  "@searchByProfileId": { "description": "Search option to find profiles by ID" },
+
+  "advancedFilters": "Advanced Filters",
+  "@advancedFilters": { "description": "Button to open advanced search filters" },
+
+  "applyFilters": "Apply Filters",
+  "@applyFilters": { "description": "Button to apply search filters" },
+
+  "resetFilters": "Reset Filters",
+  "@resetFilters": { "description": "Button to reset search filters" },
+
+  "saveSearch": "Save Search",
+  "@saveSearch": { "description": "Button to save search criteria" },
+
+  "noResults": "No Results Found",
+  "@noResults": { "description": "Message when search returns no results" },
+
+  "tryAdjustingFilters": "Try adjusting your filters to see more results",
+  "@tryAdjustingFilters": { "description": "Hint message when no results are found" },
+
+  "startChat": "Start Chat",
+  "@startChat": { "description": "Button to initiate a chat conversation" },
+
+  "typeMessage": "Type a message...",
+  "@typeMessage": { "description": "Placeholder in chat input field" },
+
+  "sendMessage": "Send Message",
+  "@sendMessage": { "description": "Button to send a chat message" },
+
+  "videoCall": "Video Call",
+  "@videoCall": { "description": "Button to start a video call" },
+
+  "voiceMessage": "Voice Message",
+  "@voiceMessage": { "description": "Button or label for voice message" },
+
+  "upgradeToPremium": "Upgrade to Premium",
+  "@upgradeToPremium": { "description": "Call to action for premium upgrade" },
+
+  "silver": "Silver",
+  "@silver": { "description": "Premium plan: Silver tier" },
+
+  "gold": "Gold",
+  "@gold": { "description": "Premium plan: Gold tier" },
+
+  "diamond": "Diamond",
+  "@diamond": { "description": "Premium plan: Diamond tier" },
+
+  "subscribe": "Subscribe",
+  "@subscribe": { "description": "Button to subscribe to a plan" },
+
+  "currentPlan": "Current Plan",
+  "@currentPlan": { "description": "Label showing the user's current subscription plan" },
+
+  "privacySettings": "Privacy Settings",
+  "@privacySettings": { "description": "Settings section for privacy controls" },
+
+  "blockedProfiles": "Blocked Profiles",
+  "@blockedProfiles": { "description": "Section showing blocked profiles" },
+
+  "profileVisibility": "Profile Visibility",
+  "@profileVisibility": { "description": "Setting to control who can see the profile" },
+
+  "photoPrivacy": "Photo Privacy",
+  "@photoPrivacy": { "description": "Setting to control photo visibility" },
+
+  "incognitoBrowsing": "Incognito Browsing",
+  "@incognitoBrowsing": { "description": "Feature to browse profiles anonymously" },
+
+  "successStories": "Success Stories",
+  "@successStories": { "description": "Section showcasing successful matches" },
+
+  "shareYourStory": "Share Your Story",
+  "@shareYourStory": { "description": "Button to share a success story" },
+
+  "couplesMatched": "Couples Matched",
+  "@couplesMatched": { "description": "Counter label for total couples matched" },
+
+  "verified": "Verified",
+  "@verified": { "description": "Verification status: verified" },
+
+  "pending": "Pending",
+  "@pending": { "description": "Verification status: pending" },
+
+  "unverified": "Unverified",
+  "@unverified": { "description": "Verification status: unverified" },
+
+  "idVerified": "ID Verified",
+  "@idVerified": { "description": "Badge showing ID verification" },
+
+  "phoneVerified": "Phone Verified",
+  "@phoneVerified": { "description": "Badge showing phone verification" },
+
+  "educationVerified": "Education Verified",
+  "@educationVerified": { "description": "Badge showing education verification" },
+
+  "incomeVerified": "Income Verified",
+  "@incomeVerified": { "description": "Badge showing income verification" },
+
+  "profileManagedByFamily": "Profile Managed by Family",
+  "@profileManagedByFamily": { "description": "Label when profile is managed by family members" },
+
+  "profileCreatedBy": "Profile Created By",
+  "@profileCreatedBy": { "description": "Label indicating who created the profile" },
+
+  "kundaliMatch": "Kundali Match",
+  "@kundaliMatch": { "description": "Feature for kundali/horoscope matching" },
+
+  "compatibility": "Compatibility",
+  "@compatibility": { "description": "Label for compatibility assessment" },
+
+  "matchScore": "Match Score",
+  "@matchScore": { "description": "Label for compatibility match score" },
+
+  "ashtakootMilan": "Ashtakoot Milan",
+  "@ashtakootMilan": { "description": "Traditional horoscope matching system" },
+
+  "editProfile": "Edit Profile",
+  "@editProfile": { "description": "Button to edit profile" },
+
+  "viewProfile": "View Profile",
+  "@viewProfile": { "description": "Button to view a profile" },
+
+  "shareProfile": "Share Profile",
+  "@shareProfile": { "description": "Button to share a profile" },
+
+  "reportProfile": "Report Profile",
+  "@reportProfile": { "description": "Button to report a profile" },
+
+  "blockProfile": "Block Profile",
+  "@blockProfile": { "description": "Button to block a profile" },
+
+  "save": "Save",
+  "@save": { "description": "Save button text" },
+
+  "cancel": "Cancel",
+  "@cancel": { "description": "Cancel button text" },
+
+  "next": "Next",
+  "@next": { "description": "Next button text" },
+
+  "back": "Back",
+  "@back": { "description": "Back button text" },
+
+  "submit": "Submit",
+  "@submit": { "description": "Submit button text" },
+
+  "continue_": "Continue",
+  "@continue_": { "description": "Continue button text" },
+
+  "done": "Done",
+  "@done": { "description": "Done button text" },
+
+  "skip": "Skip",
+  "@skip": { "description": "Skip button text" },
+
+  "seeAll": "See All",
+  "@seeAll": { "description": "Button to see all items in a section" },
+
+  "loading": "Loading...",
+  "@loading": { "description": "Loading indicator text" },
+
+  "error": "Error",
+  "@error": { "description": "Generic error title" },
+
+  "retry": "Retry",
+  "@retry": { "description": "Retry button text" },
+
+  "noInternet": "No Internet Connection",
+  "@noInternet": { "description": "Message when there is no internet connectivity" },
+
+  "somethingWentWrong": "Something went wrong. Please try again.",
+  "@somethingWentWrong": { "description": "Generic error message" },
+
+  "deleteAccount": "Delete Account",
+  "@deleteAccount": { "description": "Button to delete the account" },
+
+  "confirmDelete": "Are you sure you want to delete your account? This action cannot be undone.",
+  "@confirmDelete": { "description": "Confirmation dialog for account deletion" },
+
+  "termsAndConditions": "Terms and Conditions",
+  "@termsAndConditions": { "description": "Link to terms and conditions" },
+
+  "privacyPolicy": "Privacy Policy",
+  "@privacyPolicy": { "description": "Link to privacy policy" },
+
+  "changeLanguage": "Change Language",
+  "@changeLanguage": { "description": "Setting to change the app language" },
+
+  "changeTheme": "Change Theme",
+  "@changeTheme": { "description": "Setting to change the app theme" },
+
+  "lightMode": "Light Mode",
+  "@lightMode": { "description": "Theme option: light" },
+
+  "darkMode": "Dark Mode",
+  "@darkMode": { "description": "Theme option: dark" },
+
+  "systemDefault": "System Default",
+  "@systemDefault": { "description": "Theme option: follow system setting" }
+}
